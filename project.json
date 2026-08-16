@@ -1,0 +1,17 @@
+{
+  "number": 264,
+  "name": "public-bus-matcher",
+  "title": "Public Bus Matcher",
+  "niche": "route transfer comparison for commuters",
+  "target_user": "transport planners",
+  "primary_skill": "JavaScript graph logic",
+  "secondary_skills": "Matcher, validation, documentation, privacy-aware sample data",
+  "stack": "web",
+  "kind": "web",
+  "workflow": "rank candidates to needs using transparent feature overlap for route transfer comparison for commuters.",
+  "input_data": "candidate and requirement records",
+  "expected_output": "ranked matches with explanations",
+  "uniqueness": "Domain public-bus addresses route transfer comparison for commuters; workflow matcher uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 27,
+  "workflow_index": 4
+}
